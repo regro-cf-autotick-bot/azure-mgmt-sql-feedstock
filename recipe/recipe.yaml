@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: azure-mgmt-sql
-  version: 3.0.1
+  version: "4.0.0"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.zip
-  sha256: 129042cc011225e27aee6ef2697d585fa5722e5d1aeb0038af6ad2451a285457
+  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
+  sha256: b39756f9cf8acee72764f1c745211c6c635fa5f6bfc27174de2a58690917262b
 
 build:
   number: 0
